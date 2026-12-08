@@ -4,7 +4,7 @@
 
 ## A Quick Backstory
 
-I am a lifelong computer enthusiast with so many years of hands-on experience that I am significantly older than Google. Because of what I do, I frequently end up installing and configuring operating systems — both for myself and for friends and acquaintances. Over the years, I developed a standard checklist of tweaks I always apply right after installing Windows. To save myself from repeating the exact same clicks every single time, I decided to pack my routine into a Windows unattended answer file (`autounattend.xml`). Hopefully, this repository will save you some time too.
+I am a lifelong computer enthusiast with so many years of hands-on experience that I am significantly older than Google🥸. Because of what I do, I frequently end up installing and configuring operating systems – both for myself and for friends and acquaintances. Over the years, I developed a standard checklist of tweaks I always apply right after installing Windows. To save myself from repeating the exact same clicks every single time, I decided to pack my routine into a Windows unattended answer file (`autounattend.xml`). Hopefully, this repository will save you some time too.
 
 I must give credit where credit is due: the inspiration and foundation for this setup came from the wonderful [Unattend Generator by Christoph Schneegans](https://schneegans.de/windows/unattend-generator/). I highly recommend checking it out if you get interested in Windows unattended installations.
 
@@ -62,7 +62,7 @@ This repository provides a ready-to-use `autounattend.xml` for **Windows 11 Pro 
 
 ## Небольшая предыстория
 
-Я большой энтузиаст компьютеров с многолетним опытом — настолько многолетним, что я существенно старше, чем Google. По роду своей деятельности мне часто приходится устанавливать и настраивать операционные системы и помогать с этим моим друзьям и знакомым. Я привык делать определённый набор настроек после установки Windows и, чтобы не тратить время на одни и те же действия вручную, решил собрать всё в файл автоматических ответов установщика Windows (`autounattend.xml`). Возможно, кому-то этот сценарий тоже сэкономит время.
+Я большой энтузиаст компьютеров с многолетним опытом – настолько многолетним, что я существенно старше, чем Google🥸. По роду своей деятельности мне часто приходится устанавливать и настраивать операционные системы и помогать с этим моим друзьям и знакомым. Я привык делать определённый набор настроек после установки Windows и, чтобы не тратить время на одни и те же действия вручную, решил собрать всё в файл автоматических ответов установщика Windows (`autounattend.xml`). Возможно, кому-то этот сценарий тоже сэкономит время.
 
 Должен упомянуть, что вдохновение и основу для этого сценария я получил на замечательном сайте-генераторе [schneegans.de/windows/unattend-generator/](https://schneegans.de/windows/unattend-generator/), который искренне рекомендую почитать всем, кто заинтересовался этой темой.
 
@@ -110,5 +110,5 @@ This repository provides a ready-to-use `autounattend.xml` for **Windows 11 Pro 
    Password=
    ComputerName=Workstation-PC
    ```
-3. Запустите `apply-config.bat` на Windows — скрипт автоматически обновит `autounattend.xml` вашими значениями.
+3. Запустите `apply-config.bat` на Windows – скрипт автоматически обновит `autounattend.xml` вашими значениями.
 4. Загрузитесь с флешки и установите Windows 11.
