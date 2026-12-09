@@ -55,6 +55,22 @@ This repository provides a ready-to-use `autounattend.xml` for **Windows 11 Pro 
 3. Run `apply-config.bat` on Windows to inject those values into `autounattend.xml`.
 4. Boot from the USB drive and install Windows 11 as usual.
 
+### Software Installation (`Software/install.bat`)
+
+You can run `Software\install.bat` after Windows setup to interactively select and install common apps via `winget`.
+
+If a package (such as `Google.Chrome`) fails with `Installer hash does not match` (exit code `-1978335215`) because the vendor updated the installer before the `winget` manifest was updated, you can override the hash check:
+
+1. Open a terminal **as Administrator** and enable the override setting (once):
+   ```cmd
+   winget settings --enable InstallerHashOverride
+   ```
+2. Open a **regular (non-admin)** terminal and run the installation with `--ignore-security-hash`:
+   ```cmd
+   winget install --id=Google.Chrome -e --ignore-security-hash --accept-package-agreements --accept-source-agreements
+   ```
+   *(Note: `winget` blocks `--ignore-security-hash` when running as Administrator. You can disable the setting afterward with `winget settings --disable InstallerHashOverride`.)*
+
 ---
 
 <a name="русская-версия"></a>
@@ -112,3 +128,19 @@ This repository provides a ready-to-use `autounattend.xml` for **Windows 11 Pro 
    ```
 3. Запустите `apply-config.bat` на Windows – скрипт автоматически обновит `autounattend.xml` вашими значениями.
 4. Загрузитесь с флешки и установите Windows 11.
+
+### Установка программ (`Software/install.bat`)
+
+После установки Windows можно запустить `Software\install.bat`, чтобы выбрать в графическом окне нужные программы и установить их через `winget`.
+
+Если при установке пакета (например, `Google.Chrome`) возникает ошибка `Installer hash does not match` (код `-1978335215`) — это означает, что разработчик обновил файл установщика быстрее, чем обновился манифест в репозитории `winget`. Чтобы обойти проверку хэша вручную:
+
+1. Откройте терминал **от имени администратора** и один раз разрешите переопределение хэша:
+   ```cmd
+   winget settings --enable InstallerHashOverride
+   ```
+2. Откройте **обычный терминал (без прав администратора)** и запустите установку с флагом `--ignore-security-hash`:
+   ```cmd
+   winget install --id=Google.Chrome -e --ignore-security-hash --accept-package-agreements --accept-source-agreements
+   ```
+   *(Примечание: при запуске от имени администратора `winget` блокирует `--ignore-security-hash`. После установки настройку при желании можно отключить обратно: `winget settings --disable InstallerHashOverride`.)*
